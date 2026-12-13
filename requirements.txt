@@ -1,0 +1,10 @@
+
+fastapi
+uvicorn[standard]
+sqlalchemy
+scikit-learn
+numpy
+pydantic
+python-dotenv
+httpx
+pytest
